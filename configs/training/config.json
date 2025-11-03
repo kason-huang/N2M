@@ -27,7 +27,7 @@
         }
     },
     "dataset": {
-        "dataset_path": "datasets/test",
+        "dataset_path": "datasets/lamp.png",
         "anno_path": "meta_aug.json",
         "pointnum": 8192,
         "train_val_ratio": 0.9,
@@ -55,9 +55,9 @@
             }
         },
         "wandb": {
-            "name": null,
-            "project": null,
-            "entity": null
+            "name": "N2M",
+            "project": "N2M",
+            "entity": "qinkai1994-aaa"
         },
         "output_dir": "training/test"
     }
